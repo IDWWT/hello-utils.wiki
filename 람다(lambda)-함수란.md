@@ -23,7 +23,7 @@ add = lambda x, y: x + y
 print(add(3, 5))  # 출력: 8
 ```
 
-## hello-user 앱에서 사용 사례
+## hello-user 에서 사용 사례
 - user_id 컬럼의 default 값을 `uuid.uuid4()` 으로 지정했더니,
   - 실행할 때마다 같은 값이 할당됨
   - `uuid.uuid4()` 의 결과값이 default 값으로 사용되기 때문
