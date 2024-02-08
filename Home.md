@@ -8,3 +8,4 @@ Welcome to the hello-utils wiki!
 # Python
 * [내부 클래스(inner class) 란](https://github.com/IDWWT/hello-utils/wiki/%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4(inner-class)-%EB%9E%80)
 * [*args 와 **kwargs 란](https://github.com/IDWWT/hello-utils/wiki/*args-%EC%99%80-**kwargs-%EB%9E%80)
+* [람다(lambda) 함수란](https://github.com/IDWWT/hello-utils/wiki/%EB%9E%8C%EB%8B%A4(lambda)-%ED%95%A8%EC%88%98%EB%9E%80)
