@@ -12,3 +12,4 @@ Welcome to the hello-utils wiki!
 
 # Spring
 * [Annotations](https://github.com/IDWWT/hello-utils/wiki/%5BSpring%5D-Annotations)
+* [enum](https://github.com/IDWWT/hello-utils/wiki/enum)
