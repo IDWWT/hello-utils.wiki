@@ -22,3 +22,6 @@
 - Relay는 GraphQL Mutation을 실행할 때, 
   - 필요에 따라 optimistic 업데이트를 선택적으로 지원하며,
   - 로컬 데이터의 업데이트를 지원하면서, 화면에 표시된 데이터가 항상 최신 상태로 유지되도록 보장한다
+
+# 참고
+- [Relay - relay official docs](https://relay.dev/)
