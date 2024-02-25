@@ -6,9 +6,9 @@ Welcome to the hello-utils wiki!
 * [Mount Type](https://github.com/IDWWT/hello-utils/wiki/%5BDocker%5D-Mount-Type)
 
 # Python
-* [내부 클래스(inner class) 란](https://github.com/IDWWT/hello-utils/wiki/%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4(inner-class)-%EB%9E%80)
-* [*args 와 **kwargs 란](https://github.com/IDWWT/hello-utils/wiki/*args-%EC%99%80-**kwargs-%EB%9E%80)
-* [람다(lambda) 함수란](https://github.com/IDWWT/hello-utils/wiki/%EB%9E%8C%EB%8B%A4(lambda)-%ED%95%A8%EC%88%98%EB%9E%80)
+* [내부 클래스(inner class) 란](https://github.com/IDWWT/hello-utils/wiki/%5BPython%5D-%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4(inner-class)-%EB%9E%80)
+* [*args 와 **kwargs 란](https://github.com/IDWWT/hello-utils/wiki/%5BPython%5D-*args-%EC%99%80-**kwargs-%EB%9E%80)
+* [람다(lambda) 함수란](https://github.com/IDWWT/hello-utils/wiki/%5BPython%5D-%EB%9E%8C%EB%8B%A4(lambda)-%ED%95%A8%EC%88%98%EB%9E%80)
 
 # Spring
 * [Annotations](https://github.com/IDWWT/hello-utils/wiki/%5BSpring%5D-Annotations)
