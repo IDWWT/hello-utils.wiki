@@ -15,3 +15,6 @@ Welcome to the hello-utils wiki!
 * [enum](https://github.com/IDWWT/hello-utils/wiki/enum)
 * [QueryDSL](https://github.com/IDWWT/hello-utils/wiki/QueryDSL)
 * [Spring, Spring Boot, JPA](https://github.com/IDWWT/hello-utils/wiki/Spring,-Spring-Boot,-JPA)
+
+# GraphQL
+* [커서(Cursor)란](https://github.com/IDWWT/hello-utils/wiki/%5BGraphQL%5D-%EC%BB%A4%EC%84%9C(Cursor)%EB%9E%80)
