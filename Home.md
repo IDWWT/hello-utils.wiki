@@ -18,3 +18,6 @@ Welcome to the hello-utils wiki!
 
 # GraphQL
 * [커서(Cursor)란](https://github.com/IDWWT/hello-utils/wiki/%5BGraphQL%5D-%EC%BB%A4%EC%84%9C(Cursor)%EB%9E%80)
+
+# Next.js
+* [[Next.js] 엣지 런타임(Edge runtime)이란](https://github.com/IDWWT/hello-utils/wiki/%5BNext.js%5D-%EC%97%A3%EC%A7%80-%EB%9F%B0%ED%83%80%EC%9E%84(Edge-runtime)%EC%9D%B4%EB%9E%80)
