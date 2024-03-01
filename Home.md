@@ -20,3 +20,4 @@ Welcome to the hello-utils wiki!
 
 # Next.js
 * [[Next.js] 엣지 런타임(Edge runtime)이란](https://github.com/IDWWT/hello-utils/wiki/%5BNext.js%5D-%EC%97%A3%EC%A7%80-%EB%9F%B0%ED%83%80%EC%9E%84(Edge-runtime)%EC%9D%B4%EB%9E%80)
+* [[Next.js] 빌드 속도 비교](https://github.com/IDWWT/hello-utils/wiki/%5BNext.js%5D-%EB%B9%8C%EB%93%9C-%EC%86%8D%EB%8F%84-%EB%B9%84%EA%B5%90)
